@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">ParApp</string>
+
+    <!-- Menu -->
+    <string name="item_home">Home</string>
+    <string name="item_registry">Registry</string>
+    <string name="hint_name">Name…</string>
+    <string name="register_name">Register Name</string>
+    <string name="delete_registered_name">Delete Registered Name</string>
+    <string name="reset_checkboxes">Reset checkboxes</string>
+    <string name="info">Info</string>
+    <string name="dev_info">Developed by Jason Tan\nCopyright © 2026 Jason Tan\nLicensed under GPL-v3</string>
+    <string name="dev_contact">Developer Info Email: iasonas.tan@gmail.com Website: jason.xo.je Instagram: iasonas_tan</string>
+    <string name="app_icon_desc">App icon</string>
+    <string name="no_names">No names are registered yet.</string>
+</resources>

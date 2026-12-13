@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_centerInParent="true"
+        android:orientation="vertical"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        tools:ignore="UselessParent">
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:gravity="center"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content">
+
+            <ImageView
+                android:contentDescription="@string/app_icon_desc"
+                android:src="@mipmap/ic_launcher_round"
+                android:scaleType="fitCenter"
+                android:layout_width="35dp"
+                android:layout_height="35dp" />
+
+            <TextView
+                android:layout_margin="15dp"
+                android:id="@+id/app_name_tv"
+                android:textSize="25sp"
+                android:fontFamily="@font/ibm_plex_mono_bold"
+                android:text="@string/app_name"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content" />
+        </LinearLayout>
+
+        <TextView
+            android:fontFamily="@font/ibm_plex_mono_semibold"
+            android:layout_margin="15dp"
+            android:id="@+id/developer_info_tv"
+            android:text="@string/dev_info"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+
+        <TextView
+            android:fontFamily="@font/ibm_plex_mono_semibold"
+            android:layout_margin="15dp"
+            android:id="@+id/developer_contact_tv"
+            android:text="@string/dev_contact"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content" />
+    </LinearLayout>
+
+</RelativeLayout>
