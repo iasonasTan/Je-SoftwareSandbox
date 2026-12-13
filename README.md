@@ -23,7 +23,8 @@ A collection of applications and games made by Jason Tan.
 │   ├── Android # (All made in java)
 │   │   ├── Irregular-Verbs-Quiz # Asks you for Irregular Verbs of the english language
 │   │   ├── Linguistic-Links-Quiz # Asks you for the Categories of the greek linguistic links
-│   │   └── Math-Helper-Quiz # Asks you for the result of simple mathematical operations
+│   │   ├── Math-Helper-Quiz # Asks you for the result of simple mathematical operations
+│   │   └── Par App # Lets you make a reusable checklist
 │   └── Desktop
 │       ├── TierList # Tier list app for desktop (made with JavaFX)
 │       ├── App-Server-Ascii-Art # Version checking server with a very nice ascii effect of the java logo (Made with java)
