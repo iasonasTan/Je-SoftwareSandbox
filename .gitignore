@@ -3,3 +3,5 @@
 *.out
 *.kate-swp
 *.rv1.*
+/Apps/Android/ParApp/app/release/
+/Games/Android/Bricks-Breaker-NoLib/.idea/
