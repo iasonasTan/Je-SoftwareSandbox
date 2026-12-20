@@ -11,7 +11,7 @@
         android:supportsRtl="true"
         android:theme="@style/Base.Theme.IrregularVerbsQuiz">
         <activity
-            android:name=".VerbsComtdActivity"
+            android:name=".VerbsCompletedActivity"
             android:exported="false" />
         <activity
             android:name=".MainActivity"

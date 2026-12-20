@@ -3,33 +3,26 @@ package com.app.irrverbquiz.fragment;
 import android.annotation.SuppressLint;
 import android.content.Context;
 import android.content.Intent;
-import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.inputmethod.EditorInfo;
 import android.widget.EditText;
-import android.widget.TextView;
 
 import androidx.annotation.NonNull;
 import androidx.annotation.Nullable;
-import androidx.core.graphics.Insets;
-import androidx.core.view.ViewCompat;
-import androidx.core.view.WindowInsetsCompat;
 import androidx.fragment.app.Fragment;
 
 import com.app.irrverbquiz.R;
 import com.app.irrverbquiz.verbs.VerbInfo;
-import com.app.irrverbquiz.VerbsComtdActivity;
+import com.app.irrverbquiz.VerbsCompletedActivity;
 import com.app.irrverbquiz.verbs.VerbsLoader;
-import com.google.android.material.bottomnavigation.BottomNavigationView;
 import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 import com.google.android.material.textfield.TextInputEditText;
 import com.google.android.material.textview.MaterialTextView;
 
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 public final class QuizFragment extends Fragment {
@@ -116,7 +109,7 @@ public final class QuizFragment extends Fragment {
         // check if all are completed
         if(mVerbIndex>=mVerbInfos.size()) {
             VerbsLoader.instance.loadVerbs(requireContext(), mVerbInfos);
-            Intent intent = new Intent(requireContext(), VerbsComtdActivity.class);
+            Intent intent = new Intent(requireContext(), VerbsCompletedActivity.class);
             requireContext().startActivity(intent);
         }
         // load & show next verb

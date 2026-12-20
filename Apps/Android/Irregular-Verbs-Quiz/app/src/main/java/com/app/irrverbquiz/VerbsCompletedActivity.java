@@ -1,5 +1,6 @@
 package com.app.irrverbquiz;
 
+import android.content.Context;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -8,7 +9,7 @@ import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
-public final class VerbsComtdActivity extends AppCompatActivity {
+public final class VerbsCompletedActivity extends AppCompatActivity {
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
@@ -22,6 +23,7 @@ public final class VerbsComtdActivity extends AppCompatActivity {
         });
 
         findViewById(R.id.close_button).setOnClickListener(v -> {
+            getSharedPreferences("preferences", Context.MODE_PRIVATE).edit().putInt("index", 0).apply();
             finish();
         });
     }
