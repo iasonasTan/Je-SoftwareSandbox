@@ -12,7 +12,6 @@ import android.content.SharedPreferences;
 import android.graphics.Color;
 import android.os.Bundle;
 import android.os.VibrationEffect;
-import android.provider.Settings;
 import android.util.TypedValue;
 import android.view.LayoutInflater;
 import android.view.View;
@@ -169,7 +168,7 @@ public final class QuizFragment extends AbstractPage {
         private Button constructButton(final ChoiceManager.Choice choice) {
             Button button = new Button(requireContext());
             button.setText(choice.NAME);
-            button.setTypeface(ResourcesCompat.getFont(requireContext(), R.font.droidsans_bold));
+            button.setTypeface(ResourcesCompat.getFont(requireContext(), R.font.droid_sans_bold));
             button.setLayoutParams(getButtonLayoutParams());
             button.setOnClickListener(new AnswerChecker(choice));
             button.setTextSize(19);

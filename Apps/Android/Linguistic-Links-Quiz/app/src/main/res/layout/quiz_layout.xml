@@ -8,7 +8,7 @@
     <LinearLayout
         android:id="@+id/top_panel"
         android:orientation="vertical"
-        android:background="@drawable/text_background"
+        android:background="@drawable/layout_background"
         android:layout_width="match_parent"
         android:layout_height="wrap_content">
 
@@ -16,9 +16,10 @@
             android:id="@+id/question_view"
             android:layout_margin="5dp"
             android:textAlignment="center"
+            android:background="@drawable/text_background"
             android:padding="5dp"
             android:text="@string/unknown"
-            android:fontFamily="@font/droidsans_bold"
+            android:fontFamily="@font/droid_sans_bold"
             android:textSize="23sp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>
@@ -34,7 +35,8 @@
             android:layout_margin="5dp"
             android:textAlignment="center"
             android:padding="5dp"
-            android:fontFamily="@font/droidsans_bold"
+            android:background="@drawable/text_background"
+            android:fontFamily="@font/droid_sans_bold"
             android:textSize="22sp"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"/>

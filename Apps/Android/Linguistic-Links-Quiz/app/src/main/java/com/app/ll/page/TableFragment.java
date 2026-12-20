@@ -100,7 +100,7 @@ public class TableFragment extends AbstractPage {
             // noinspection all
             textView.setText(name+": "+words);
             textView.setLayoutParams(params);
-            textView.setTypeface(ResourcesCompat.getFont(requireContext(), R.font.droidsans_bold));
+            textView.setTypeface(ResourcesCompat.getFont(requireContext(), R.font.droid_sans_bold));
             textView.setTextSize(25);
             textView.setPadding(5, 5, 5, 5);
             root.addView(textView);
