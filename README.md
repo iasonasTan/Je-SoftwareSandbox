@@ -1,6 +1,10 @@
 # Je Software Sandbox
 A collection of applications and games made by Jason Tan.
 
+## LICENSE
+Every sub-project in this repository is licensed under GPL-v3
+See license here [LICENSE](https://github.com/iasonasTan/Je-SoftwareSandbox/blob/master/LICENSE.md)
+
 ## Languages
 <img height="50" alt="cNc++" src="https://github.com/user-attachments/assets/66289d02-8617-467d-8088-1c7c1a8cab12" />
 <img height="50" alt="dlang" src="https://github.com/user-attachments/assets/868353e0-c876-477e-8a57-4d2d37c5e09a" />
