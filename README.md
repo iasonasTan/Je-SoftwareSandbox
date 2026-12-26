@@ -41,7 +41,10 @@ See license here [LICENSE](https://github.com/iasonasTan/Je-SoftwareSandbox/blob
 │       ├── TodoList-Swing # Simple GUI todo list app made with Java and JavaSwing/AWT.
 │       └── WordFinder-Swing # GUI app that finds hidden words inside of a matrix.
 ├── Experiments
-│   └── coop # OOP Implemented with C
+│   ├── SDL # A project where I try stuff with SDL2 (plain C)
+│   ├── Algorithms # Some algorithms implemented in some languages
+│   ├── Equation Solver # I made this while I was in classroom. Don't even remember what it does.
+│   └── Coop # OOP Implemented with C
 └── Games
     ├── Android # (All made with java)
     │   ├── Bricks-Breaker-NoLib # Bricks Breaking game made with Andriod API 'SurfaceView'

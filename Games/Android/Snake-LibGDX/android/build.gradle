@@ -31,7 +31,7 @@ android {
 		}
   }
   defaultConfig {
-    applicationId 'com.game.snake'
+    applicationId 'com.game.snakeg'
     minSdkVersion 21
     targetSdkVersion 35
     versionCode 3

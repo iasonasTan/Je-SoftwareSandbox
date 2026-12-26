@@ -12,3 +12,4 @@ app/build
 .kotlin
 .gradle
 app/.gradle
+app/release/
