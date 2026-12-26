@@ -11,7 +11,7 @@
  * @param imagepath The path to the image to set as background
  */
 void UI_Create(struct UI* ui, char* imagepath) {
-    ui->win = SDL_CreateWindow("Window", 0, 0, 500, 500, 0);
+    ui->win = SDL_CreateWindow(WINDOW_TITLE, WINDOW_X, WINDOW_Y, WINDOW_WIDTH, WINDOW_HEIGHT, 0);
     ui->rendr = SDL_CreateRenderer(ui->win, -1, 0);
     ui->textr = IMG_LoadTexture(ui->rendr, imagepath);
 }

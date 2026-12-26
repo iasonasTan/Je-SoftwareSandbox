@@ -3,6 +3,12 @@
 #include <SDL2/SDL.h>
 #include <SDL2/SDL_image.h>
 
+#define WINDOW_TITLE "SDL IMAGE VIEWER"
+#define WINDOW_X 100
+#define WINDOW_Y 10
+#define WINDOW_WIDTH 500
+#define WINDOW_HEIGHT 500
+
 /**
  * Contains UI/SDL stuff. Every texture should be in there
  */
