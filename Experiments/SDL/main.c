@@ -9,13 +9,13 @@ struct UI {
     SDL_Texture* textr;
 };
 
-void create(struct UI* ui) {
+void UI_create(struct UI* ui, char* imagepath) {
     ui->win = SDL_CreateWindow("Window", 0, 0, 500, 500, 0);
     ui->rendr = SDL_CreateRenderer(ui->win, -1, 0);
-    ui->textr = IMG_LoadTexture(ui->rendr, "img.jpg");    
+    ui->textr = IMG_LoadTexture(ui->rendr, imagepath);
 }
 
-int destroy(struct UI* ui, int es) {
+int UI_destroy(struct UI* ui, int es) {
     // Destroy first what you created last
     SDL_DestroyTexture(ui->textr);
     SDL_DestroyRenderer(ui->rendr);
@@ -26,29 +26,33 @@ int destroy(struct UI* ui, int es) {
     return es;
 }
 
-void events(struct UI* ui) {
+void UI_events(struct UI* ui) {
     int exit = 0;
     SDL_Event event;
     while(!exit) {
 	while(SDL_PollEvent(&event)) {
-	    int cond = event.key.keysym.sym == SDLK_LEFT || event.key.keysym.sym == SDLK_RIGHT;
-	    if(event.type == SDL_KEYDOWN && cond) { exit = 1; }
+	    if(event.type == SDL_KEYDOWN && event.key.keysym.sym == SDLK_ESCAPE) { exit = 1; }
 	}
     }
 }
 
-void process(struct UI* ui) {
+void UI_process(struct UI* ui) {
     SDL_RenderClear(ui->rendr);
     SDL_RenderCopy(ui->rendr, ui->textr, NULL, NULL);
     SDL_RenderPresent(ui->rendr);
 }
 
-int main() {
-    struct UI ui;
-    create(&ui);
+int main(int argc, char **argv) {
+    if(argc < 2) {
+        printf("Fatal error: No image path argument.\n");
+        return 1;
+    }
 
-    process(&ui);
-    events(&ui);
-    
-    return destroy(&ui, 0);
+    struct UI ui;
+    UI_create(&ui, argv[1]);
+
+    UI_process(&ui);
+    UI_events(&ui);
+
+    return UI_destroy(&ui, 0);
 }
