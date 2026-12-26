@@ -10,10 +10,10 @@ int main(int argc, char **argv) {
     }
 
     struct UI ui;
-    UI_create(&ui, argv[1]);
+    UI_Create(&ui, argv[1]);
 
-    UI_process(&ui);
-    UI_events(&ui);
+    UI_Process(&ui);
+    UI_Events(&ui);
 
-    return UI_destroy(&ui, 0);
+    return UI_Destroy(&ui, 0);
 }

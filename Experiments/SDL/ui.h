@@ -9,10 +9,10 @@ struct UI {
     SDL_Texture* textr;
 };
 
-void UI_create(struct UI* ui, char* imagepath);
+void UI_Create(struct UI* ui, char* imagepath);
 
-int UI_destroy(struct UI* ui, int es);
+int UI_Destroy(struct UI* ui, int es);
 
-void UI_events(struct UI* ui);
+void UI_Events(struct UI* ui);
 
-void UI_process(struct UI* ui);
+void UI_Process(struct UI* ui);
