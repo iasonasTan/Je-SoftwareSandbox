@@ -4,6 +4,7 @@
 #include "ui.h"
 
 int main(int argc, char **argv) {
+    // Exit with error message if there's no image param
     if(argc < 2) {
         printf("Fatal error: No image path argument.\n");
         return 1;
